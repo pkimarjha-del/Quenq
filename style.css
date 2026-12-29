@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #080b12;
+  color: #fff;
+  font: 16px/1.45 Arial, sans-serif;
+}
+
+#quenq {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  border: 0;
+  background: #080b12;
+}
+
+button {
+  min-height: 48px;
+  padding: 10px 16px;
+  border: 1px solid #72809a;
+  border-radius: 6px;
+  background: #172033;
+  color: inherit;
+  font: inherit;
+}
+
+button:focus-visible {
+  outline: 3px solid #72b7ff;
+  outline-offset: 2px;
+}
+
+#panel-toggle {
+  position: fixed;
+  z-index: 2;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  opacity: 0.8;
+}
+
+#panel {
+  position: fixed;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  width: min(560px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  padding: 24px;
+  transform: translate(-50%, -50%);
+  border: 1px solid #53627d;
+  border-radius: 12px;
+  background: rgba(10, 15, 25, 0.97);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.65);
+}
+
+#panel[hidden] {
+  display: none;
+}
+
+#panel h1 {
+  margin: 4px 0 16px;
+  font-size: 1.5rem;
+}
+
+#panel button {
+  margin: 6px 6px 6px 0;
+}
+
+.note {
+  color: #c4cede;
+  font-size: 0.9rem;
+}
+
+body.keyboard-navigation #panel-toggle {
+  opacity: 1;
+  outline: 2px solid #72b7ff;
+}
