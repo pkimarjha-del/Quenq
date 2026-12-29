@@ -1,0 +1,21 @@
+{
+  "id": "com.custom.quenq",
+  "version": "1.0.0",
+  "vendor": "Quenq",
+  "type": "web",
+  "main": "index.html",
+  "title": "Quenq",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "transparent": true,
+  "disableBackHistoryAPI": true,
+  "disableScreenSaver": true,
+  "allowVideoCapture": true,
+  "allowAudioCapture": true,
+  "useVirtualKeyboard": true,
+  "supportMouse": true,
+  "supportGamepad": true,
+  "requiredPermissions": [
+    "all"
+  ]
+}

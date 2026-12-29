@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="dark">
+    <title>Quenq</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <iframe id="quenq" src="https://quenq.com/" title="Quenq" allow="autoplay; fullscreen" allowfullscreen></iframe>
+
+    <button id="panel-toggle" type="button" aria-controls="panel" aria-expanded="false" aria-label="Show app controls">
+      Quenq TV
+    </button>
+    <aside id="panel" aria-label="App controls" hidden>
+      <button id="close-panel" type="button" aria-label="Close app controls">Close</button>
+      <h1>Quenq TV</h1>
+      <p id="storage-status" role="status">Checking storage support…</p>
+      <p id="storage-usage"></p>
+      <p class="note">Storage status is for this wrapper's origin. Quenq's embedded storage is isolated by the browser.</p>
+      <p id="input-status">Keyboard navigation: off. The Magic Remote pointer and mouse remain available.</p>
+      <button id="input-toggle" type="button" aria-pressed="false">Toggle keyboard navigation</button>
+      <button id="open-direct" type="button">Open Quenq directly</button>
+      <p class="note">If Quenq refuses framing, open it directly. Direct mode gives Quenq its own origin but hides this wrapper's controls.</p>
+    </aside>
+
+    <script src="app.js"></script>
+  </body>
+</html>
